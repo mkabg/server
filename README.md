@@ -17,7 +17,7 @@ node app.js
 ```
 
 Server will run on:  
-`http://localhost:7000`
+`http://localhost:3000`
 
 ---
 
